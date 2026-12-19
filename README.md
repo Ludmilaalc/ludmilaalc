@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Ludmila Carvalho  
 
 🎯 **Data Analyst | Aspiring Data Scientist | Python Developer**  
-🔹 Background in **Project Management & Communication**, now applying skills in **AI, Machine Learning, and Web Development**.  
+🔹 Background in **Project Management & Communication**, combining 13+ years of experience with hands-on projects in **Data Analytics, AI, Machine Learning, and Workflow Automation**. 
 
 ---
 
