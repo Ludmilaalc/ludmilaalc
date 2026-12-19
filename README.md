@@ -36,9 +36,21 @@
 
 ---
 
-## 📈 GitHub Stats
-![Ludmila's GitHub stats](https://github-readme-stats.vercel.app/api?username=ludmilaalc&show_icons=true&theme=tokyonight)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ludmilaalc&layout=compact&theme=tokyonight)
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Ludmilaalc&show_icons=true&hide_rank=true&include_all_commits=true&theme=dark&bg_color=1B1218&title_color=E6A15A&text_color=F2E8DF&icon_color=C87954&border_color=5B3542"
+    height="165"
+    alt="GitHub Stats"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ludmilaalc&layout=compact&langs_count=6&theme=dark&bg_color=1B1218&title_color=E6A15A&text_color=F2E8DF&border_color=5B3542"
+    height="165"
+    alt="Top Languages"
+  />
+</p>
 
 ---
 
