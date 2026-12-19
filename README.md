@@ -6,10 +6,13 @@
 ---
 
 ## ✨ About Me
-- 📊 Exploring **Data Science & Machine Learning** (pandas, numpy, scikit-learn, keras)  
-- 🌍 Open to **remote opportunities**  
-- 💻 Building projects in **Python, Django, Flask & Cloud**  
-- 🧩 Creativity + Data Analysis = meaningful solutions  
+- 🤖 Developing **AI-powered solutions, intelligent agents & workflow automation**
+- 📊 Applying **Data Science, Machine Learning & Data Analytics** to solve real-world problems
+- 🔗 Building integrations with **Python, n8n, APIs, Gemini & Supabase**
+- 🚀 Combining **13+ years of Project Management experience** with technology, data and innovation
+- 🌍 Open to **remote opportunities** in AI, Data & Product Management
+
+**Turning data, technology and creativity into meaningful solutions.**
 
 ---
 
@@ -25,7 +28,6 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ### 🤖 AI, Automation & Data Integration
-
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
